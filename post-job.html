@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillBridge - Post a Job</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1><a href="index.html">SkillBridge</a></h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="post-job.html" class="active">Post Job</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="profile.html">Profile</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="card">
+        <h2>Post a Job Vacancy</h2>
+        <p style="margin-bottom: 20px">
+          Employers: Fill out the form below to connect with skilled
+          individuals.
+        </p>
+
+        <form action="#" method="post">
+          <label for="jobTitle">Job Title</label>
+          <input
+            type="text"
+            id="jobTitle"
+            name="jobTitle"
+            placeholder="e.g., Junior Developer"
+            required
+          />
+
+          <label for="skills">Skills Required (Comma separated)</label>
+          <input
+            type="text"
+            id="skills"
+            name="skills"
+            placeholder="e.g., HTML, CSS, Video Editing"
+            required
+          />
+
+          <label for="description">Job Description (Optional)</label>
+          <textarea
+            id="description"
+            name="description"
+            rows="6"
+            placeholder="Describe the role..."
+          ></textarea>
+
+          <label for="jobPhotos">Upload Job/Company Photos (Optional)</label>
+          <input
+            type="file"
+            id="jobPhotos"
+            name="jobPhotos"
+            accept="image/*"
+            multiple
+          />
+          <p
+            style="
+              font-size: 13px;
+              color: #777;
+              margin-top: -10px;
+              margin-bottom: 15px;
+            "
+          >
+            You can select multiple photos showing the office or projects.
+          </p>
+
+          <label for="videoLink"
+            >Link to Job/Company Description Video (Optional)</label
+          >
+          <input
+            type="url"
+            id="videoLink"
+            name="videoLink"
+            placeholder="https://youtube.com/your-video"
+          />
+
+          <button type="submit" class="btn">Publish Job Listing</button>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2024 SkillBridge Concept.</p>
+      </div>
+    </footer>
+  </body>
+</html>

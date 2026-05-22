@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillBridge - My Profile</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1><a href="index.html">SkillBridge</a></h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="post-job.html">Post Job</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="profile.html" class="active">Profile</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="card profile-view">
+        <div class="profile-header">
+          <div class="profile-pic">
+            <img
+              src="#"
+              alt="[ User Photo ]"
+              style="max-width: 100%; max-height: 100%; display: none"
+            />
+            <span style="color: #777; font-weight: bold">Photo</span>
+          </div>
+          <div>
+            <h2>Namsel Bomjan</h2>
+            <p>Web Development Student</p>
+          </div>
+        </div>
+        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee" />
+
+        <h3>Skills</h3>
+        <p>HTML, CSS, Video Production, Graphic Design</p>
+        <br />
+        <h3>About</h3>
+        <p>
+          I am a passionate learner aiming to bridge the gap between technical
+          skills and creative visual storytelling. I love creating web projects
+          and sharing my knowledge through video.
+        </p>
+      </div>
+
+      <div class="card edit-profile-section">
+        <h3>Edit Profile Details</h3>
+        <p style="margin-bottom: 15px">
+          Use this form to update your information and portfolio.
+        </p>
+
+        <form action="#" method="post">
+          <label for="fullName">Full Name</label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            value="Namsel Bomjan "
+          />
+
+          <label for="userSkills">Skills (Comma separated)</label>
+          <input
+            type="text"
+            id="userSkills"
+            name="userSkills"
+            value="HTML, CSS, Video Production, Graphic Design"
+          />
+
+          <label for="about">About Section</label>
+          <textarea id="about" name="about" rows="4">
+I am a passionate learner...</textarea
+          >
+
+          <label for="profilePicture">Update Profile Picture</label>
+          <input
+            type="file"
+            id="profilePicture"
+            name="profilePicture"
+            accept="image/*"
+          />
+
+          <button type="submit" class="btn">Save Changes</button>
+        </form>
+      </div>
+
+      <div class="card profile-portfolio">
+        <h3>My Skill Portfolio</h3>
+
+        <h4>My Demonstration Videos</h4>
+        <div class="media-placeholder video-box" style="margin-bottom: 20px">
+          ▶ [ Demonstration Video Player ]<br />
+          "Building my first website"
+        </div>
+        <a href="#" class="btn">Upload New Video</a>
+
+        <br /><br /><br />
+
+        <h4>My Project Photos (Skill Gallery)</h4>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          <div class="media-placeholder photo-box">Project Screenshot</div>
+          <div class="media-placeholder photo-box">Certificate</div>
+          <div class="media-placeholder photo-box">Workspace Photo</div>
+        </div>
+        <br />
+        <form action="#" method="post">
+          <label for="portfolioPhoto">Add New Project Photo</label>
+          <input
+            type="file"
+            id="portfolioPhoto"
+            name="portfolioPhoto"
+            accept="image/*"
+          />
+          <button type="submit" class="btn">Add Photo</button>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2024 SkillBridge Concept.</p>
+      </div>
+    </footer>
+  </body>
+</html>

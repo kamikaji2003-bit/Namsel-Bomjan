@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillBridge - Community Feed</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1><a href="index.html">SkillBridge</a></h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="post-job.html">Post Job</a></li>
+            <li><a href="community.html" class="active">Community</a></li>
+            <li><a href="profile.html">Profile</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="container">
+      <h2>Community Skill Sharing</h2>
+      <p style="margin-bottom: 20px">
+        Learn from others and share your knowledge using text, photos, and
+        videos.
+      </p>
+
+      <div class="card create-post">
+        <h3>Share Something New</h3>
+        <form action="#" method="post">
+          <label for="postTitle">Post Title</label>
+          <input
+            type="text"
+            id="postTitle"
+            name="postTitle"
+            placeholder="e.g., Understanding CSS Grid"
+          />
+
+          <label for="postContent">Description</label>
+          <textarea
+            id="postContent"
+            name="postContent"
+            rows="3"
+            placeholder="Explain your skill..."
+          ></textarea>
+
+          <div style="display: flex; gap: 15px; flex-wrap: wrap">
+            <div style="flex: 1">
+              <label for="postPhoto">Upload Photo (Optional)</label>
+              <input
+                type="file"
+                id="postPhoto"
+                name="postPhoto"
+                accept="image/*"
+              />
+            </div>
+            <div style="flex: 1">
+              <label for="postVideoLink">Video Link (Optional)</label>
+              <input
+                type="url"
+                id="postVideoLink"
+                name="postVideoLink"
+                placeholder="https://youtube.com/..."
+              />
+            </div>
+          </div>
+
+          <button type="submit" class="btn">Create Post</button>
+        </form>
+      </div>
+
+      <hr style="margin: 30px 0; border: 0; border-top: 2px solid #ddd" />
+
+      <h3>Recent Posts</h3>
+      <br />
+
+      <div class="card community-post">
+        <h4>Tutorial: How to set up an HTML Form</h4>
+        <p>
+          <strong>Shared by:</strong> <a href="profile.html">Alex Rivera</a> (10
+          hours ago)
+        </p>
+        <p>
+          A quick video demonstration showing how to create a simple form for
+          user feedback. Check out the video below!
+        </p>
+        <div class="media-placeholder video-box">
+          ▶ [ Embedded Skill Video ]<br />
+          "HTML Form Basics" (Duration: 5:12)
+        </div>
+        <a href="#" class="btn btn-secondary">Like</a>
+        <a href="#" class="btn btn-secondary">Comment</a>
+      </div>
+
+      <div class="card community-post">
+        <h4>Workspace Setup for Productivity</h4>
+        <p><strong>Shared by:</strong> Maria K. (1 day ago)</p>
+        <p>
+          Just reorganized my desk to help me focus on coding. The dual monitors
+          make a huge difference! Here’s a photo of the new setup.
+        </p>
+        <div class="media-placeholder" style="width: 100%; height: 350px">
+          🖼 [ Shared Workspace Photo ]
+        </div>
+        <a href="#" class="btn btn-secondary">Like</a>
+        <a href="#" class="btn btn-secondary">Comment</a>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2024 SkillBridge Concept.</p>
+      </div>
+    </footer>
+  </body>
+</html>
